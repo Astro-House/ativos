@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que falta fazer — Terra de Histórias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* Página temporária de trabalho: sai antes da entrega */
+.resumo-topo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.resumo-topo div{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:var(--sombra)}
+.resumo-topo b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:2rem;line-height:1}
+.resumo-topo span{color:var(--tinta-2);font-size:.9rem}
+@media(max-width:700px){.resumo-topo{grid-template-columns:1fr}}
+.progresso{height:10px;border-radius:999px;background:var(--areia-2);overflow:hidden;margin-top:18px}
+.progresso i{display:block;height:100%;width:0;background:var(--eucalipto);transition:width .3s}
+.tarefa{background:#fff;border-radius:20px;box-shadow:var(--sombra);padding:22px 24px;margin:16px 0;display:grid;grid-template-columns:34px 1fr;gap:14px}
+.tarefa input{width:26px;height:26px;accent-color:var(--eucalipto);margin-top:4px;cursor:pointer}
+.tarefa.feita{opacity:.55}
+.tarefa.feita h3{text-decoration:line-through}
+.tarefa h3{font-size:1.2rem;margin-bottom:.25em}
+.tarefa .onde{font-size:.85rem;color:var(--tinta-2);margin-bottom:10px}
+.tarefa ol,.tarefa ul{margin:.4em 0 .6em;padding-left:1.2em}
+.tarefa li{margin-bottom:.35em}
+.pill{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;padding:2px 10px;border-radius:999px;margin-right:6px;vertical-align:2px}
+.obrig{background:#FBD9CF;color:#8a3f2e}
+.melhor{background:var(--menta);color:var(--eucalipto)}
+.juntos{background:var(--ceu);color:#2f5470}
+.dica{background:var(--papel);border-radius:12px;padding:10px 14px;font-size:.92rem;color:var(--tinta-2)}
+.grupo{margin-top:56px}
+.grupo:first-of-type{margin-top:0}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="index.html"><span class="ponto"></span>Terra de Histórias</a>
+    <nav><ul class="menu">
+      <li><a href="index.html">Apresentação</a></li>
+      <li><a href="blog.html">Blogue</a></li>
+      <li><a href="recursos.html">Recursos</a></li>
+      <li><a href="tarefas.html" aria-current="page">O que falta</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<section class="capa-simples">
+  <div class="wrap estreito">
+    <span class="etiqueta">Página temporária · sai antes da entrega</span>
+    <h1>O que falta fazer</h1>
+    <p class="lead">Tudo o que falta para o trabalho cumprir o guião da professora, por página e por ordem. Cada tarefa diz onde está no site, o que fazer e como. Vai marcando o que fores acabando.</p>
+    <div class="resumo-topo">
+      <div><b id="nTotal">0</b><span>tarefas no total</span></div>
+      <div><b id="nObrig">0</b><span>obrigatórias (contam para a nota)</span></div>
+      <div><b id="nFeitas">0</b><span>já marcadas como feitas</span></div>
+    </div>
+    <div class="progresso"><i id="barra"></i></div>
+  </div>
+</section>
+<div class="padrao" aria-hidden="true"></div>
+
+<section class="bloco">
+  <div class="wrap estreito">
+
+    <div class="dica" style="margin-bottom:28px">
+      <b>Como usar esta página.</b> No site, cada caixa tracejada vermelha <span style="color:#8a3f2e">«⚑ Em falta»</span> é um sítio onde tens de pôr alguma coisa. Escreve os textos num Word ou nas notas do telemóvel e manda ao teu irmão: nós metemos no site. <b>Regra de ouro:</b> todos os textos têm de ser escritos por ti, por palavras tuas. O guião proíbe textos feitos por IA. Podes pedir ajuda para perceber, cortar e rever.
+    </div>
+
+    <!-- ============ APRESENTAÇÃO ============ -->
+    <div class="grupo">
+      <span class="num">Página 1</span>
+      <h2>Apresentação</h2>
+
+      <div class="tarefa" data-id="t1">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Reescrever o texto «Sobre este portal»</h3>
+          <div class="onde">Onde: <a href="index.html#portal">Apresentação → Sobre este portal</a> · 80 a 120 palavras</div>
+          <p>O texto atual é bom, mas faltam duas coisas que o guião pede:</p>
+          <ol>
+            <li><b>Dizer o tema:</b> «Literatura infantil e diálogo intercultural na sala do pré-escolar».</li>
+            <li><b>Explicar as páginas e como navegar:</b> uma frase para cada uma — Apresentação (quem és e a tua visão), Blogue (recensão, ficha, opinião, o teu conto e a contação), Recursos (artigos, infográfico e lista de livros). E dizer que se muda de página no menu lá em cima.</li>
+          </ol>
+          <div class="dica">Para caber em 120 palavras, encurta a parte «encontrarás também o meu perfil…», porque a explicação das páginas já cobre isso.</div>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t2">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill juntos">Fazemos juntos</span>Afinar o texto do pitch e gravar o vídeo</h3>
+          <div class="onde">Onde: <a href="index.html#pitch">Apresentação → A educadora que quero ser</a> · vídeo de 90 s a 2 min, com legendas</div>
+          <p>Vamos trabalhar nisto juntos amanhã. O que tens de saber já:</p>
+          <ul>
+            <li><b>Gancho (15 s):</b> tem de ser uma memória, uma imagem ou uma pergunta. O atual é uma frase geral. Pensa numa memória tua com crianças ou com um livro (por exemplo, alguém a contar-te Os Três Porquinhos).</li>
+            <li><b>Quem sou (20 s):</b> não pode repetir o texto do perfil. Diz o essencial de outra forma.</li>
+            <li><b>A minha visão (45 s):</b> liga às Orientações Curriculares (OCEPE, 2016) com 1 ou 2 ideias concretas: a criança como sujeito ativo, o brincar como forma de aprender, a importância de escutar a criança.</li>
+            <li><b>Fecho (10 s):</b> uma frase-assinatura curta, que fique na cabeça.</li>
+            <li>Na gravação: falar sem ler, olhar para a câmara, boa luz e som, sem diapositivos.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ BLOGUE ============ -->
+    <div class="grupo">
+      <span class="num">Página 2</span>
+      <h2>Blogue</h2>
+
+      <div class="tarefa" data-id="t3">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Aumentar a recensão de O Gato e o Escuro</h3>
+          <div class="onde">Onde: <a href="blog.html#recensao">Blogue → Recensão</a> · tem cerca de 340 palavras, o guião pede 400 a 600</div>
+          <p>Faltam ~80 a 150 palavras. Acrescenta um parágrafo sobre o que o guião pede e não está lá:</p>
+          <ul>
+            <li><b>Ritmo e sonoridade:</b> como soa o texto lido em voz alta? Há repetições, palavras inventadas, frases curtas?</li>
+            <li><b>Marcas de oralidade:</b> há expressões que parecem de alguém a contar uma história?</li>
+            <li><b>Paratextos:</b> o que se vê na contracapa e nas guardas (as páginas coloridas do início e do fim do livro)?</li>
+          </ul>
+          <div class="dica">Precisas do livro à frente para isto. Se não o tiveres, procura na biblioteca da faculdade ou numa biblioteca municipal (está no Plano Nacional de Leitura).</div>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t4">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Completar a ficha de leitura</h3>
+          <div class="onde">Onde: <a href="blog.html#ficha">Blogue → Ficha de leitura</a></div>
+          <p>Falta preencher quatro campos:</p>
+          <ol>
+            <li><b>Espaço e tempo:</b> onde e quando se passa a história (uma linha).</li>
+            <li><b>Recursos expressivos:</b> 2 exemplos copiados do livro <b>com o número da página</b>. Já tens a personificação «O escuro ainda chorava»: falta a página dela e mais um exemplo (uma metáfora, por exemplo).</li>
+            <li><b>Marcas culturais do país:</b> palavras, costumes ou paisagens moçambicanas. Se não houver muitas, escreve isso mesmo (bate certo com a tua recensão).</li>
+            <li><b>Apreciação pessoal:</b> 2 a 3 linhas com a tua opinião.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t5">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Aumentar o artigo de opinião</h3>
+          <div class="onde">Onde: <a href="blog.html#opiniao">Blogue → Opinião</a> · tem cerca de 420 palavras, o guião pede 500 a 700</div>
+          <p>A boa notícia: com o tema novo, o teu artigo encaixa na perfeição. Faltam ~100 palavras:</p>
+          <ol>
+            <li><b>Lead:</b> 1 a 2 frases logo a seguir ao título que apresentem a questão (ex.: uma pergunta ao leitor).</li>
+            <li><b>Um exemplo ou dado com fonte no 3.º argumento</b> (o dos preconceitos). Podes usar o artigo de Pirola e Oliveira (2017), que já está nas referências.</li>
+            <li>Opcional: um exemplo concreto de um livro moçambicano, como O Coelho e a Hiena, no 1.º argumento.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t6">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>A contação: plano da sessão, reflexão e vídeo</h3>
+          <div class="onde">Onde: <a href="blog.html#contacao">Blogue → Contação</a></div>
+          <p><b>O que é a contação?</b> É contares o teu conto (o Dudu) a um grupo de crianças do pré-escolar, numa escola, e fazeres a seguir uma pequena atividade com elas. A tua reflexão diz que o apresentaste — precisamos de saber a quem e como.</p>
+          <ol>
+            <li><b>Plano da sessão</b> (pode ser uma lista curta): data, idade e número de crianças, sítio, quanto tempo durou, como contaste (com ilustrações e vozes), como começaste (o momento de motivação), que atividade fizeste a seguir, que materiais usaste.</li>
+            <li><b>Reflexão:</b> tem ~120 palavras, o guião pede 200 a 300. Acrescenta: como reagiram as crianças, se participaram (repetiram falas? fizeram perguntas?), que estratégias usaste para as envolver, o que resultou e o que mudarias.</li>
+            <li><b>Corrigir a idade:</b> a reflexão diz «3 aos 4 anos» e o conto diz «3 aos 5». Tem de bater certo.</li>
+            <li><b>Vídeo (5 min):</b> se houve gravação, manda-a. Se não houve, fala com a professora e pergunta o que ela aceita. Não se pode inventar.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t7">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill melhor">Melhorar</span>Dar ao conto um toque mais moçambicano (opcional)</h3>
+          <div class="onde">Onde: <a href="blog.html#conto">Blogue → O meu conto</a></div>
+          <p>O guião pede palavras ou expressões locais e recursos da tradição oral. O conto já tem «Era uma vez» e um refrão («Oh, manga docinha…»), o que é ótimo. Se quiseres melhorar, podes juntar 1 ou 2 palavras moçambicanas explicadas pelo contexto. Como o conto já foi apresentado, isto é opcional.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ RECURSOS ============ -->
+    <div class="grupo">
+      <span class="num">Página 3</span>
+      <h2>Recursos</h2>
+
+      <div class="tarefa" data-id="t8">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Escrever uma frase sobre cada artigo científico</h3>
+          <div class="onde">Onde: <a href="recursos.html#leituras">Recursos → O que diz a investigação</a> · 4 frases, uma por artigo</div>
+          <p>As referências já estão certas no site. Para cada artigo, abre o link, lê o <b>resumo</b> (o «abstract», no início — demora 1 a 2 minutos) e escreve <b>uma frase tua</b> a dizer o que esse artigo traz ao teu tema:</p>
+          <ul>
+            <li><b>Debus (2021)</b> — sobre os livros de Angelina Neves que recontam histórias tradicionais de Moçambique. <a href="https://doi.org/10.21879/faeeba2358-0194.2021.v30.n62.p62-75">Abrir artigo</a></li>
+            <li><b>Garces-Bacsal (2022)</b> — sobre livros diversos no pré-escolar e a aprendizagem social e emocional (em inglês; lê só o abstract). <a href="https://doi.org/10.1177/1468798420901856">Abrir artigo</a></li>
+            <li><b>Manjate (2021)</b> — sobre O Coelho que Fugiu da História, de Rogério Manjate. <a href="https://doi.org/10.35520/mulemba.2021.v13n24a41493">Abrir artigo</a></li>
+            <li><b>Pirola e Oliveira (2017)</b> — sobre a literatura infantil na escola e a diversidade (é o que citaste no artigo de opinião). <a href="https://core.ac.uk/download/524946025.pdf">Abrir artigo</a></li>
+          </ul>
+          <div class="dica">Modelo de frase (não copiar, só a forma): «Este artigo mostra que… e por isso ajuda a perceber…».</div>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t9">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Encolher o resumo informativo</h3>
+          <div class="onde">Onde: <a href="recursos.html#leituras">Recursos → Resumo informativo</a> · tem cerca de 480 palavras, o guião pede 150 a 250</div>
+          <p>Tens de o cortar para cerca de metade. O resumo só pode ter estas 5 partes, uma ou duas frases cada:</p>
+          <ol>
+            <li><b>Objetivo</b> do texto (o que as autoras quiseram estudar).</li>
+            <li><b>Metodologia ou corpus</b> (como estudaram: revisão de estudos e proposta de um programa de leitura).</li>
+            <li><b>Principais ideias</b> (a leitura orientada ajuda a reconhecer emoções e a desenvolver a empatia; o adulto é o mediador).</li>
+            <li><b>Conclusão</b> das autoras.</li>
+            <li><b>3 a 5 palavras-chave</b> no fim.</li>
+          </ol>
+          <div class="dica">Escreve sempre na 3.ª pessoa («As autoras defendem…»), sem opinião tua e sem copiar frases do original.</div>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t10">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Completar a lista de livros</h3>
+          <div class="onde">Onde: <a href="recursos.html#obras">Recursos → Outros contos e obras</a></div>
+          <p>A tabela já tem 6 livros moçambicanos verificados. Escolhe 5 e, para cada um, escreve:</p>
+          <ul>
+            <li><b>Idade</b> recomendada (ex.: 4–6 anos).</li>
+            <li><b>Em uma frase:</b> do que trata o livro e porque é bom para a sala.</li>
+          </ul>
+          <div class="dica">Pesquisa cada título no Google ou no site do Plano Nacional de Leitura para saber do que trata. Dois deles (O Coelho e a Hiena, O Coelho e o Macaco) são contos tradicionais — ótimos para o teu tema.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ EM TODAS AS PÁGINAS ============ -->
+    <div class="grupo">
+      <span class="num">Em todas as páginas</span>
+      <h2>Regras gerais</h2>
+
+      <div class="tarefa" data-id="t11">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill obrig">Obrigatório</span>Confirmar a declaração de uso de IA de cada página</h3>
+          <div class="onde">Onde: no fim de cada página (caixa azul)</div>
+          <p>Cada página tem de terminar com: <b>que ferramenta usaste, para quê, e o que reviste tu</b>. Diz-nos com sinceridade tudo o que foi feito com IA (ChatGPT para o avatar e as ilustrações do conto, correções de texto, ajuda na construção do site e na pesquisa de referências) e nós escrevemos as caixas.</p>
+        </div>
+      </div>
+
+      <div class="tarefa" data-id="t12">
+        <input type="checkbox" aria-label="Marcar como feita">
+        <div>
+          <h3><span class="pill juntos">Fazemos nós</span>Referências, infográfico e publicação</h3>
+          <div class="onde">Do lado do teu irmão e do Claude</div>
+          <p>Tu não tens de fazer nada aqui: acertamos as referências que faltam, trocamos a fonte «Scribd» do infográfico, tiramos as caixas «Em falta» e esta página, e publicamos o site com um link para entregar.</p>
+        </div>
+      </div>
+    </div>
+
+    <a class="topo-link" href="#">↑ Voltar ao topo</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><div class="nome">Moçambique: Terra de Histórias</div>Página de trabalho temporária</div>
+    <div><a href="index.html">Apresentação</a> · <a href="blog.html">Blogue</a> · <a href="recursos.html">Recursos</a></div>
+  </div>
+</footer>
+
+<script>
+{
+  const tarefas=[...document.querySelectorAll('.tarefa')];
+  let guardado={};
+  try{guardado=JSON.parse(localStorage.getItem('th-tarefas')||'{}')}catch(e){}
+  const atualizar=()=>{
+    const feitas=tarefas.filter(t=>t.querySelector('input').checked).length;
+    document.getElementById('nTotal').textContent=tarefas.length;
+    document.getElementById('nObrig').textContent=document.querySelectorAll('.tarefa .obrig').length;
+    document.getElementById('nFeitas').textContent=feitas;
+    document.getElementById('barra').style.width=(feitas/tarefas.length*100)+'%';
+  };
+  tarefas.forEach(t=>{
+    const c=t.querySelector('input'),id=t.dataset.id;
+    c.checked=!!guardado[id];t.classList.toggle('feita',c.checked);
+    c.addEventListener('change',()=>{
+      guardado[id]=c.checked;t.classList.toggle('feita',c.checked);
+      try{localStorage.setItem('th-tarefas',JSON.stringify(guardado))}catch(e){}
+      atualizar();
+    });
+  });
+  atualizar();
+}
+</script>
+</body>
+</html>
