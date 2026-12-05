@@ -118,14 +118,14 @@ tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:var(--ink2
       <tr><td>Braços no ar</td><td>Tecido com 8% de elastano</td><td>Polar elástico</td><td>Malha</td><td>Mangas raglan, 5% de elastano</td></tr>
       <tr><td>Bolsos</td><td>3, todos com fecho</td><td>2 laterais com fecho</td><td>Bolso canguru</td><td>3 com fecho</td></tr>
       <tr><td>Marca</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td></tr>
-      <tr><td>Impressão</td><td>Transfer digital (DTF)</td><td>Transfer digital (DTF)</td><td>Serigrafia, como as t-shirts</td><td>Transfer digital (DTF)</td></tr>
+      <tr><td>Como fica a marca</td><td>Película colada a calor</td><td>Película colada a calor</td><td>Tinta no tecido, como nas t-shirts</td><td>Película colada a calor</td></tr>
       <tr><td>Cor</td><td>Verde-garrafa</td><td>Verde-garrafa</td><td>Verde-garrafa</td><td>Preto (não há verde)</td></tr>
       <tr><td>12 casacos</td><td class="num">375,84 €</td><td class="num">312,12 €</td><td class="num">314,76 €</td><td class="num">652,20 €</td></tr>
     </tbody>
   </table></div>
   <div class="notes">
-    <div class="note"><h3>Como vai a marca</h3><p>Nos softshells e no polar a marca vai em transfer digital, que é o que estas peças aceitam; na sweat vai em serigrafia, como nas t-shirts. O bordado fica para modelos mais caros. Ao peito o transfer aguenta bem. Nas costas, uma marca grande pode estalar nas dobras ao fim de muitas lavagens: lavar do avesso, a 30 °C e sem máquina de secar ajuda muito.</p></div>
-    <div class="note"><h3>Porque o peito vai a 8 cm</h3><p>Nas t-shirts o monograma BL saiu a 10 cm porque aceitámos as medidas da maquete do fornecedor, e ficou grande. Nos casacos vai a 8 cm, a medida que tínhamos definido. Antes de aprovar a maquete, meço a marca com fita numa peça vestida.</p></div>
+    <div class="note"><h3>Como fica a marca no casaco</h3><p>No softshell e no polar (A, B e D), a marca é uma película impressa que se cola ao tecido com calor. Nestes tecidos é a forma que se usa. Na sweat (C), a tinta entra no próprio tecido, como nas t-shirts que já têm, e dura tanto como a peça. Bordar a marca com linha só nos modelos mais caros.</p><p style="margin-top:8px">A marca pequena do peito aguenta bem. A grande das costas, ao fim de muitas lavagens, pode começar a estalar onde o tecido dobra. Para durar mais: lavar do avesso, a 30 °C, e não pôr na máquina de secar.</p></div>
+    <div class="note"><h3>Tamanho da marca</h3><p>Ao peito, o BL fica com 8 cm de largura, um pouco mais pequeno do que nas t-shirts (10 cm), onde pareceu grande. Nas costas, o BRAGA LUZ fica com 30 cm, como nas t-shirts.</p></div>
     <div class="note"><h3>Quantidade</h3><p>O mínimo de encomenda é 10 peças (5 no softshell com capuz). Quantas mais, mais barato fica cada casaco. Nos casacos não convém encomendar reservas: pede só as que vão ser usadas.</p></div>
     <div class="note"><h3>Prazo</h3><p>Uma encomenda feita esta semana chega por volta de <b>23 de dezembro</b>.</p></div>
   </div>
@@ -188,16 +188,16 @@ textarea{min-height:84px;resize:vertical}
 const O=[
  {k:'A',name:'Softshell sem capuz',piece:'Roly Antártida',cor:'verde-garrafa',price:375.84,rec:true,mark:'Peito 8 cm + costas 30 cm',
   plus:['Corta-vento e repele água: serve para trabalho na rua','O tecido estica (8% de elastano): mexe bem de braços no ar','Três bolsos com fecho, nada cai a subir um escadote','Leve e com bom aspeto: dá para uma reunião com um cliente'],
-  minus:['Não tem capuz: com chuva a sério precisa de boné ou gorro','Num dia muito frio pede uma camisola por baixo','A marca nas costas é transfer digital: pode estalar com muitas lavagens a quente']},
+  minus:['Não tem capuz: com chuva a sério precisa de boné ou gorro','Num dia muito frio pede uma camisola por baixo','A marca das costas é uma película colada: com muitas lavagens pode estalar']},
  {k:'B',name:'Casaco polar com fecho',piece:'Roly New Artic',cor:'verde-garrafa',price:312.12,mark:'Peito 8 cm + costas 30 cm',
   plus:['Polar elástico e macio: total liberdade de braços','Leve e quente, 300 g','Dois bolsos com fecho, escondidos nas costuras','Seca depressa e lava-se a 40 °C','Cordões de ajuste por dentro, nas ilhargas'],
-  minus:['Não tem capuz','Não protege da chuva nem do vento: em dia de chuva precisa de um impermeável por cima','O polar agarra pó e pelos e, com o uso, faz borboto','A marca é transfer digital: nas costas pode estalar com muitas lavagens a quente']},
+  minus:['Não tem capuz','Não protege da chuva nem do vento: em dia de chuva precisa de um impermeável por cima','O polar agarra pó e pelos e, com o uso, faz borboto','A marca das costas é uma película colada: com muitas lavagens pode estalar']},
  {k:'C',name:'Sweat com capuz e fecho',piece:'Roly Montblanc',cor:'verde-garrafa',price:314.76,mark:'Peito 8 cm + costas 30 cm',
-  plus:['Tem capuz','Malha confortável: mexe bem de braços no ar','Serigrafia, a mesma impressão das t-shirts: dura a vida da peça','Fácil de lavar; serve bem à limpeza, que trabalha dentro de casa'],
+  plus:['Tem capuz','Malha confortável: mexe bem de braços no ar','A marca é impressa como nas t-shirts e dura tanto como a peça','Fácil de lavar; serve bem à limpeza, que trabalha dentro de casa'],
   minus:['Não protege da chuva nem do vento: é uma camada, não um casaco de inverno','Encharca com chuva e demora a secar','Bolso sem fecho: as coisas caem','Com o uso faz borboto e fica com ar gasto']},
  {k:'D',name:'Softshell com capuz',piece:'Kariban K413',cor:'preto',price:652.20,premium:true,mark:'Peito 8 cm + costas 30 cm',
-  plus:['Três camadas com membrana respirável: impermeável até 5000 mm e não abafa','Capuz que se tira e põe, com cordão de ajuste','Mangas raglan, sem costura no ombro: a maior amplitude de braços para trabalhar em tetos e quadros','Três bolsos com fecho, um deles ao peito','Fecho escondido por dentro para a personalização: a marca fica mais limpa','Interior em micropolar, quente sem ser pesado'],
-  minus:['Não existe em verde-garrafa: fica em preto (há também cinzento, azul-marinho, azul-rei e vermelho)','A marca é transfer digital: nas costas pode estalar com muitas lavagens a quente']}];
+  plus:['Três camadas com membrana respirável: impermeável até 5000 mm e não abafa','Capuz que se tira e põe, com cordão de ajuste','Mangas raglan, sem costura no ombro: a maior amplitude de braços para trabalhar em tetos e quadros','Três bolsos com fecho, um deles ao peito','Fecho escondido por dentro que facilita aplicar a marca, que fica mais limpa','Interior em micropolar, quente sem ser pesado'],
+  minus:['Não existe em verde-garrafa: fica em preto (há também cinzento, azul-marinho, azul-rei e vermelho)','A marca das costas é uma película colada: com muitas lavagens pode estalar']}];
 const eur=v=>v.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
 const SZ=['S','M','L','XL','XXL','3XL'];
 const st={opt:'A',back:true,q:{S:0,M:0,L:0,XL:0,XXL:0,'3XL':0}};
