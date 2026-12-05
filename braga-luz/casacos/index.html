@@ -69,7 +69,7 @@ h2{font-size:clamp(22px,3vw,28px)}h3{font-size:18px}p{margin:0}
 .info{padding:18px 20px;display:flex;flex-direction:column;gap:14px}
 .info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}
 .info dt{color:var(--mute);font-weight:700}.info dd{margin:0}
-.pm{display:grid;gap:10px}
+.pm{display:grid;gap:0;border-top:1px solid var(--line);padding-top:14px}.pm .m{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
 .pm h4{margin:0 0 4px;font-size:14px}
 .pm ul{margin:0;padding-left:0;list-style:none;font-size:15px;color:var(--ink2)}
 .pm li{padding:4px 0 4px 22px;position:relative}
@@ -101,7 +101,8 @@ th{font-size:13px;color:var(--mute);background:var(--bg2);font-weight:700}
 .mh{vertical-align:top;width:21%;text-align:center;font-size:13.5px;color:var(--ink);background:var(--bg2)}.mh img{display:block;width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;margin:0 auto 8px;background:#fff;border-radius:10px}.mh span{display:block;font-weight:700;line-height:1.3;min-height:2.6em}.mh b{font-family:'Archivo Black',Arial;font-weight:400;color:var(--accent);margin-right:4px}
 @media(max-width:600px){.mh img{display:none}}
 .rt{display:inline-block;font-weight:800;font-size:13.5px;padding:2px 10px;border-radius:999px;margin-bottom:4px}.rt.r4{background:var(--accent);color:var(--accent-ink)}.rt.r3{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--ink)}.rt.r2{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}.rt.r1{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.spec{display:block;color:var(--mute);font-size:13.5px;line-height:1.35}
-tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:var(--ink2);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.sz{margin:6px 0 14px}.sz table{font-size:14px}.sz th,.sz td{padding:8px 10px;text-align:center;white-space:nowrap}.sz th:first-child,.sz td:first-child{text-align:left;white-space:normal}.sz tr.ref td{color:var(--mute);font-style:italic}td:first-child{font-weight:700;color:var(--ink2);white-space:nowrap}
 .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
 .note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .note h3{font-size:16px;margin-bottom:6px}.note p{font-size:15px;color:var(--ink2)}
@@ -165,7 +166,9 @@ textarea{min-height:84px;resize:vertical}
       <p class="hint">Só com o peito fica mais discreto e não há nada nas costas que possa estalar com as lavagens.</p>
       <div class="seg" id="segBack"></div></div>
     <div class="q"><span class="lab">3 · Tamanhos e quantidades</span>
-      <p class="hint">O casaco veste por cima da t-shirt ou de uma camisola. Quem usa L na t-shirt costuma precisar de XL no casaco. Na dúvida, escolhe o tamanho acima.</p>
+      <p class="hint">Cada casaco tem as suas medidas. A largura mede-se de uma axila à outra, com o casaco fechado e pousado numa mesa; o comprimento vai do ombro, junto à gola, até à bainha. A forma mais segura de acertar é medir um casaco que a pessoa já use e lhe sirva bem, e escolher na tabela o tamanho com medidas mais próximas. Na dúvida entre dois tamanhos, escolhe o maior.</p>
+      <div class="tbl sz"><table><thead><tr><th>Medidas em cm (largura × comprimento)</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th><th>3XL</th></tr></thead><tbody><tr><td>A · Softshell</td><td class="num">53×72</td><td class="num">55×73</td><td class="num">58×74</td><td class="num">60×75</td><td class="num">63×76</td><td class="num">—</td></tr><tr><td>B · Polar</td><td class="num">52×69</td><td class="num">55×71</td><td class="num">58×73</td><td class="num">63×75</td><td class="num">67×78</td><td class="num">—</td></tr><tr><td>C · Sweat</td><td class="num">54×64</td><td class="num">57×67</td><td class="num">60×70</td><td class="num">63×73</td><td class="num">66×76</td><td class="num">—</td></tr><tr><td>D · Softshell com capuz</td><td class="num">52×72</td><td class="num">55×74</td><td class="num">58×76</td><td class="num">61×78</td><td class="num">64×80</td><td class="num">67×82,5</td></tr><tr class="ref"><td>T-shirt que já têm</td><td class="num">—</td><td class="num">—</td><td class="num">54×74</td><td class="num">57×76</td><td class="num">—</td><td class="num">—</td></tr></tbody></table></div>
+      <p class="hint" style="margin-top:8px">Tabelas de medidas do fabricante, tal como aparecem na Teefactory ao escolher os tamanhos. As medidas podem variar cerca de 2 cm.</p>
       <div class="sizes" id="sizes"></div></div>
     <div class="live" id="live" aria-live="polite"></div>
     <div class="q"><label for="obs">4 · Algum comentário? <span style="font-weight:400;color:var(--mute)">(opcional)</span></label>
@@ -208,7 +211,7 @@ const G={
  D:{hero:[['e-mock-frente','Frente com a marca'],['e-mock-costas','Costas com a marca (cor simulada)']],th:[['e-modelo','No corpo (cor simulada)'],['e-capuz','Capuz amovível (noutra cor)'],['e-interior','Interior e bolso (noutra cor)'],['e-titanium','Também em cinzento']],
     dl:[['Tecido','3 camadas: exterior 95% poliéster e 5% elastano, membrana respirável, interior micropolar'],['Peso','340 g/m²'],['Proteção','Impermeável até 5000 mm, respirável'],['Capuz','Amovível, com cordão'],['Mangas','Raglan, punhos ajustáveis'],['Bolsos','2 frontais e 1 ao peito, com fecho'],['Cores','Preto, cinzento, azul-marinho, azul-rei, vermelho']]},
  A:{hero:[['a-mock-frente','Frente com a marca'],['a-mock-costas','Costas com a marca (cor simulada)']],th:[['a-modelo','No corpo'],['a-gola','Gola e bolso ao peito'],['a-bainha','Bainha com cordão e bolso'],['a-peito-preto','Detalhe do fecho (noutra cor)']],
-    dl:[['Tecido','Softshell de 2 camadas, 92% poliéster, 8% elastano'],['Interior','Micropolar, 300 g/m²'],['Proteção','Corta-vento, repele água (1000 mm)'],['Bolsos','3 com fecho: 1 ao peito, 2 laterais'],['Punhos','Velcro, bainha com cordão'],['Tamanhos','S a 3XL · L 58×74 cm, XL 60×75 cm']]},
+    dl:[['Tecido','Softshell de 2 camadas, 92% poliéster, 8% elastano'],['Interior','Micropolar, 300 g/m²'],['Proteção','Corta-vento, repele água (1000 mm)'],['Bolsos','3 com fecho: 1 ao peito, 2 laterais'],['Punhos','Velcro, bainha com cordão'],['Tamanhos','S a XXL · L 58×74 cm, XL 60×75 cm']]},
  B:{hero:[['d-mock-frente','Frente com a marca'],['d-mock-costas','Costas com a marca (cor simulada)']],th:[['d-modelo','No corpo (cor simulada)'],['d-lado','De lado (cor simulada)'],['d-costas-foto','Costas, sem marca (cor simulada)']],
     dl:[['Tecido','Polar (fleece) 100% poliéster, elástico'],['Peso','300 g/m²'],['Proteção','Aquece, mas não protege da chuva nem do vento'],['Capuz','Não tem'],['Bolsos','2 laterais com fecho, nas costuras'],['Punhos','Remate elástico, ajusta ao pulso'],['Ajuste','Cordões laterais por dentro']]},
  C:{hero:[['c-mock-frente','Frente com a marca'],['c-mock-costas','Costas com a marca (cor simulada)']],th:[['c-modelo','No corpo'],['c-capuz','Com o capuz'],['c-bolso','Bolso canguru'],['c-lado','De lado']],
