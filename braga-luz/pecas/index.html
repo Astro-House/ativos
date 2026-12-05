@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coletes, calças e gorros Braga Luz · Decisões</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;700&display=swap">
+<style>
+/* VOICE: próximo, direto, de tio para sobrinho — números certos, sem floreados
+   IDEA: a folha de escolha que se leva ao armazém: três peças penduradas, uma escolhe-se
+   PICTURE: as três silhuetas em verde-garrafa, lado a lado, com a marca onde vai
+   COLOUR and TYPE: abeto/osso/sálvia da Braga Luz; Archivo Black + Manrope
+   LAYOUT: hero escuro, três cartões de escolha, comparação, perguntas, envio */
+:root{color-scheme:light dark;--abeto:#123527;--osso:#F4F1EA;--salvia:#8FCBA5;--garrafa:#1d4a35;
+--bg:light-dark(#F4F1EA,#0F2A1F);--bg2:light-dark(#EDE9DD,#123527);--card:light-dark(#FCFBF6,#173F2E);--ink:light-dark(#123527,#F4F1EA);--ink2:light-dark(#41504A,#D8DFD9);--mute:light-dark(#66756d,#A9BBB0);--line:light-dark(#D9D3C4,#2C5A45);--accent:light-dark(#1F5C41,#8FCBA5);--accent-ink:light-dark(#F4F1EA,#123527);--warn:light-dark(#8a4b12,#f0b37a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black","Arial Black",Arial,sans-serif;font-weight:400;margin:0;text-wrap:balance;line-height:1.08}
+h2{font-size:clamp(22px,3vw,28px)}h3{font-size:18px}p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 18px 72px}
+.sec{margin-top:52px}.lead{color:var(--ink2);max-width:68ch;margin-top:8px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+.hero{background:var(--abeto);color:var(--osso);border-radius:14px;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+.hero small{display:block;color:var(--salvia);font-weight:700;font-size:14px;margin-bottom:10px}
+.hero h1{font-size:clamp(30px,4.6vw,48px)}
+.hero p{color:rgba(244,241,234,.88);margin-top:14px;font-size:17px;max-width:56ch}
+.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trio figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;position:relative}.trio img{width:100%;aspect-ratio:1;object-fit:contain;display:block}.trio span{position:absolute;left:8px;top:6px;font-family:'Archivo Black',Arial;color:#123527;font-size:18px}
+.pill{display:inline-flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill a{color:var(--osso);border:1px solid rgba(244,241,234,.35);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;font-size:14px}
+.pill a:focus-visible{outline:2px solid var(--salvia);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+
+
+.ficha{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ficha.sel{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.fhead{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.fhead .l{font-family:"Archivo Black",Arial;font-size:30px;color:var(--accent);margin-right:10px}
+.fhead h3{display:inline;font-size:22px}
+.fhead .rec{font-size:13px;font-weight:700;background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:3px 9px;margin-left:8px;vertical-align:middle}
+.fhead .rec.prem{background:var(--bg2);color:var(--ink)}.fhead .pr{font-family:"Archivo Black",Arial;font-size:26px}.fhead .pu{color:var(--mute);font-size:14px}
+.fbody{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0}
+.gal{background:#fff;padding:14px;display:grid;gap:10px}
+.hero2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal figure{margin:0;position:relative;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1}
+.gal .hero2 img{object-fit:contain;background:#fff}
+.gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(18,53,39,.86);color:#F4F1EA;font-size:12.5px;font-weight:700;padding:3px 8px;border-radius:6px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.thumbs img{aspect-ratio:4/5}
+.info{padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}
+.info dt{color:var(--mute);font-weight:700}.info dd{margin:0}
+.pm{display:grid;gap:0;border-top:1px solid var(--line);padding-top:14px}.pm .m{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.pm h4{margin:0 0 4px;font-size:14px}
+.pm ul{margin:0;padding-left:0;list-style:none;font-size:15px;color:var(--ink2)}
+.pm li{padding:4px 0 4px 22px;position:relative}
+.pm .p li::before{content:"+";position:absolute;left:4px;color:var(--accent);font-weight:800}
+.pm .m li::before{content:"−";position:absolute;left:4px;color:var(--warn);font-weight:800}
+.pick2{margin-top:auto;font:700 15px Manrope,Arial;min-height:46px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.ficha.sel .pick2{background:var(--accent);color:var(--accent-ink)}
+.pick2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nota-img{font-size:13px;color:var(--mute);margin-top:10px}
+.lb{position:fixed;inset:0;background:rgba(10,20,15,.92);display:none;align-items:center;justify-content:center;z-index:9;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:88vh;border-radius:8px;background:#fff}
+.lb p{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#F4F1EA;font-weight:700}
+@media(max-width:860px){.fbody{grid-template-columns:1fr}}
+@media(max-width:480px){.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-top:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);background:var(--bg2);font-weight:700}
+.mh{vertical-align:top;width:21%;text-align:center;font-size:13.5px;color:var(--ink);background:var(--bg2)}.mh img{display:block;width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;margin:0 auto 8px;background:#fff;border-radius:10px}.mh span{display:block;font-weight:700;line-height:1.3;min-height:2.6em}.mh b{font-family:'Archivo Black',Arial;font-weight:400;color:var(--accent);margin-right:4px}
+@media(max-width:600px){.mh img{display:none}}
+.rt{display:inline-block;font-weight:800;font-size:13.5px;padding:2px 10px;border-radius:999px;margin-bottom:4px}.rt.r4{background:var(--accent);color:var(--accent-ink)}.rt.r3{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--ink)}.rt.r2{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}.rt.r1{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.spec{display:block;color:var(--mute);font-size:13.5px;line-height:1.35}
+tr:last-child td{border-bottom:0}
+.sz{margin:6px 0 14px}.sz table{font-size:14px}.sz th,.sz td{padding:8px 10px;text-align:center;white-space:nowrap}.sz th:first-child,.sz td:first-child{text-align:left;white-space:normal}.sz tr.ref td{color:var(--mute);font-style:italic}td:first-child{font-weight:700;color:var(--ink2);white-space:nowrap}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.note h3{font-size:16px;margin-bottom:6px}.note p{font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.notes{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8.5em;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.5em;color:var(--mute);font-weight:700}}
+
+
+.form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin-top:16px;display:grid;gap:22px}
+.q label,.q .lab{display:block;font-weight:700;margin-bottom:8px}
+.q .hint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{font:700 15px Manrope,Arial;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.seg button:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sizes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.sizes div{display:grid;gap:4px;text-align:center;font-weight:700;font-size:14px}
+input,textarea{font:16px Manrope,Arial;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.sizes input{text-align:center;min-height:44px}
+textarea{min-height:84px;resize:vertical}
+.live{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;background:var(--bg2);border-radius:10px;padding:14px 16px}
+.live b{font-family:"Archivo Black",Arial;font-size:26px}.live span{color:var(--ink2);font-size:15px}
+.live .over{color:var(--warn);font-weight:700}
+.out{background:var(--abeto);color:var(--osso);border-radius:12px;padding:18px}
+.out pre{white-space:pre-wrap;font:15px/1.6 Manrope,Arial;margin:0 0 14px;background:rgba(244,241,234,.07);padding:14px;border-radius:8px;border:1px solid rgba(244,241,234,.15)}
+.btn{display:inline-flex;align-items:center;min-height:44px;font:700 15px Manrope,Arial;padding:10px 18px;border-radius:999px;border:0;background:var(--osso);color:var(--abeto);cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.w{background:var(--salvia)}
+.out small{display:block;color:rgba(244,241,234,.75);font-size:13px}
+@media(max-width:600px){.sizes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.foot{margin-top:44px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+.fichas .ficha:first-child{margin-top:16px}
+.hero2:has(figure:only-child){grid-template-columns:1fr}
+.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.exg{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#fff;padding:12px}
+.exg figure{margin:0;cursor:zoom-in}.exg img{width:100%;aspect-ratio:1;object-fit:contain;display:block;border-radius:8px}
+.exi{padding:16px 18px;display:grid;gap:8px}.exi p{color:var(--ink2);font-size:15px}.exi .pu{color:var(--mute);font-size:14px}
+.sub{margin-top:14px}.sub[hidden]{display:none}
+.sizes.wide{grid-template-columns:repeat(12,minmax(0,1fr))}
+.sz td{font-variant-numeric:tabular-nums}
+@media(max-width:860px){.extra{grid-template-columns:1fr}.sizes.wide{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:600px){.sizes.wide{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.gal{grid-template-columns:1fr 1fr;align-content:start}.gal .hero2,.gal .thumbs{display:contents}.gal img{height:auto;aspect-ratio:1;object-fit:contain;background:#fff}
+.trio span{top:auto;bottom:6px;left:6px;font:700 12.5px Manrope,Arial;background:rgba(18,53,39,.86);color:#F4F1EA;padding:2px 8px;border-radius:6px}
+
+.gal{grid-template-columns:1fr 1fr}.gal .thumbs{display:grid;grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.gal .thumbs img{aspect-ratio:1}
+.gal .hero2{display:contents}
+.gal .thumbs figcaption{font-size:11px;padding:2px 6px;left:5px;bottom:5px;right:5px;line-height:1.25}
+
+.fbody{align-items:start}.gal{align-self:start}
+
+.fbody{align-items:stretch}
+.gal{display:flex!important;flex-direction:column;gap:10px;align-self:stretch}
+.gal .hero2{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+.gal .hero2 img{aspect-ratio:1;object-fit:contain;height:auto}
+.gal .thumbs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;flex:1;min-height:0}
+.gal .thumbs figure{height:100%;min-height:120px}
+.gal .thumbs img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+@media(max-width:860px){.gal .thumbs{grid-auto-rows:auto}.gal .thumbs img{aspect-ratio:1;height:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <small>Braga Luz · roupa de trabalho · dezembro 2026</small>
+    <h1>Coletes, calças e gorros para a equipa</h1>
+    <p>Alex, depois dos casacos, juntei mais três peças que completam a farda: o colete multibolsos que ficou por fazer em setembro, calças de trabalho e um gorro para o inverno. Há várias opções de cada, todas com a marca aplicada. Escolhes as que quiseres (podes ficar só com uma peça), dizes quantas e de que tamanho, e mandas-me tudo pelo botão no fim.</p>
+    <nav class="pill"><a href="#coletes">Coletes</a><a href="#calcas">Calças</a><a href="#gorros">Gorros</a><a href="#responder">Responder</a></nav>
+  </div>
+  <div class="trio"><figure><img src="img/co-b-frente.jpg" alt="Colete acolchoado com a marca"><span>Colete</span></figure><figure><img src="img/ca-b-frente.jpg" alt="Calças de trabalho com a marca na perna"><span>Calças</span></figure><figure><img src="img/go-b.jpg" alt="Gorro com o BL bordado"><span>Gorro</span></figure><figure><img src="img/co-a-frente.jpg" alt="Colete multibolsos bege com a marca"><span>Colete</span></figure></div>
+</header>
+
+<section class="sec cat" id="coletes">
+  <h2>Coletes multibolsos</h2>
+  <p class="lead">Preços para <b>5 coletes</b>, o mínimo de encomenda, sem IVA e com portes, com o BL ao peito e o BRAGA LUZ nas costas. Em setembro pediste 2 coletes: ficariam 3 de reserva.</p>
+  <div class="fichas" data-cat="co"></div>
+</section>
+
+<section class="sec cat" id="calcas">
+  <h2>Calças de trabalho</h2>
+  <p class="lead">Duas opções para a equipa da eletricidade. Preços para <b>6 calças</b>, sem IVA e com portes, com o BL a meio da coxa esquerda. O mínimo de encomenda é 5.</p>
+  <div class="fichas" data-cat="ca"></div>
+</section>
+
+<section class="sec cat" id="gorros">
+  <h2>Gorros</h2>
+  <p class="lead">Preços para <b>10 gorros</b>, o mínimo de encomenda, sem IVA e com portes, com o BL bordado à frente. Os três são em verde-garrafa, a cor das t-shirts e dos casacos.</p>
+  <div class="fichas" data-cat="go"></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Imagem em grande"><img id="lbi" alt=""><p id="lbc"></p></div>
+<p class="nota-img">As imagens com a marca são simulações nossas, à escala, feitas sobre fotos reais do fabricante, na cor da encomenda. A marca acompanha as dobras e a luz do tecido para mostrar como fica de facto.</p>
+
+<section class="sec" id="notas">
+  <h2>Bom saber</h2>
+  <div class="notes">
+    <div class="note"><h3>Como fica a marca</h3><p>Nos coletes e nas calças, a marca é uma película impressa que se cola ao tecido com calor, como nos casacos. A do peito e a da perna aguentam bem. A grande das costas, ao fim de muitas lavagens (a partir de umas 50 a 100), pode começar a estalar onde o tecido dobra. Lavar do avesso, a 30 °C, e sem máquina de secar ajuda a durar mais.</p><p style="margin-top:8px">Nos gorros, o BL é bordado com linha: não sai nem estala com as lavagens.</p></div>
+    <div class="note"><h3>Tamanho da marca</h3><p>BL com 8 cm de largura ao peito do colete, o mesmo dos casacos. Nas calças fica com 8 cm, a meio da coxa esquerda. Nas costas do colete, o BRAGA LUZ fica com 30 cm, como nas t-shirts (20 cm no colete de alta visibilidade, onde tem de caber acima da faixa refletora). No gorro, o BL bordado fica com cerca de 7 cm.</p></div>
+    <div class="note"><h3>Quantidades e preço</h3><p>Os preços desta página são para as quantidades indicadas em cada peça (5 coletes, 6 calças, 10 gorros). Com outra quantidade o total muda; antes de encomendar confirmo-te o valor certo para a quantidade que escolheres. A cor e os tamanhos não mudam o preço.</p></div>
+    <div class="note"><h3>Prazo</h3><p>Uma encomenda feita esta semana chega por volta de <b>23 de dezembro</b>. A exceção é o colete A, que o fabricante só consegue entregar a <b>12 de janeiro</b>.</p></div>
+  </div>
+</section>
+
+
+<section class="sec" id="responder">
+  <h2>Responder</h2>
+  <p class="lead">Escolhe o que queres de cada peça (ou «não quero») e diz quantas e de que tamanho. Com isto confirmo os preços com a Teefactory e mando-te a maquete para aprovares, como da outra vez.</p>
+  <form class="form" id="f">
+    <div class="q"><span class="lab">1 · Colete</span><div class="seg" data-pick="co"></div>
+      <div class="sub" data-show="co">
+      <p class="hint">Mede um colete que já use e lhe sirva bem: largura de uma axila à outra, com o colete fechado e pousado numa mesa, e comprimento do ombro, junto à gola, até à bainha. Escolhe na tabela o tamanho com medidas mais próximas; na dúvida, o maior. Se for para usar por cima de um casaco, conta com um tamanho acima.</p>
+      <div class="tbl sz"><table><thead><tr><th>Medidas em cm (largura × comprimento)</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th><th>3XL</th></tr></thead><tbody>
+      <tr><td>A · Multibolsos leve</td><td class="num">55×66</td><td class="num">58×68</td><td class="num">61×70</td><td class="num">64×72</td><td class="num">70×76</td><td class="num">70×76</td></tr>
+      <tr><td>B · Acolchoado</td><td class="num">55×64</td><td class="num">58×66</td><td class="num">61×68</td><td class="num">64×70</td><td class="num">67×72</td><td class="num">—</td></tr>
+      <tr><td>C · Alta visibilidade</td><td class="num">52×68</td><td class="num">55×70</td><td class="num">58×72</td><td class="num">62×74</td><td class="num">66×76</td><td class="num">—</td></tr>
+      <tr class="ref"><td>A medida que nos deste em setembro</td><td colspan="6" class="num">58×72</td></tr></tbody></table></div>
+      <div class="sizes" data-q="co"></div></div></div>
+    <div class="q"><span class="lab">2 · Calças</span><div class="seg" data-pick="ca"></div>
+      <div class="sub" data-show="ca">
+      <p class="hint">Mede umas calças que a pessoa já use e lhe sirvam bem: largura da cintura com as calças abotoadas e pousadas numa mesa, de um lado ao outro, e comprimento total, da cintura à bainha. Escolhe o número com medidas mais próximas; na dúvida, o maior.</p>
+      <div class="tbl sz"><table><thead><tr><th>Medidas em cm (cintura × comprimento)</th><th>38</th><th>40</th><th>42</th><th>44</th><th>46</th><th>48</th><th>50</th><th>52</th><th>54</th><th>56</th><th>58</th><th>60</th></tr></thead><tbody>
+      <tr><td>A · Tecido misto</td><td>34×106</td><td>36×106</td><td>38×107</td><td>40×107</td><td>42×108</td><td>44×108</td><td>46×108</td><td>48×108</td><td>50×110</td><td>52×110</td><td>54×110</td><td>56×110</td></tr>
+      <tr><td>B · Algodão reforçado</td><td>36×106</td><td>38×106,5</td><td>40×107</td><td>42×107,5</td><td>44×108</td><td>46×108,5</td><td>48×109</td><td>50×109,5</td><td>52×110</td><td>54×110</td><td>56×110</td><td>58×110</td></tr></tbody></table></div>
+      <div class="sizes wide" data-q="ca"></div></div></div>
+    <div class="q"><span class="lab">3 · Gorro</span><div class="seg" data-pick="go"></div>
+      <div class="sub" data-show="go"><p class="hint">Tamanho único, serve a todos.</p><div class="sizes" data-q="go"></div></div></div>
+    <div class="live" id="live" aria-live="polite"></div>
+    <div class="q"><p class="hint" style="margin:0">As tabelas de medidas são do fabricante, tal como aparecem na Teefactory ao escolher os tamanhos, e podem variar cerca de 2 cm. No colete A, a Teefactory mostra a mesma medida para XXL e 3XL: se precisares desses tamanhos, confirmo a medida antes de encomendar.</p></div>
+    <div class="q"><label for="obs">4 · Algum comentário? <span style="font-weight:400;color:var(--mute)">(opcional)</span></label>
+      <textarea id="obs" placeholder="Por exemplo: para quem é cada peça, ou alguma dúvida sobre os tamanhos."></textarea></div>
+    <div class="out">
+      <pre id="msg"></pre>
+      <button type="button" class="btn w" id="copy">Copiar resposta</button>
+      <a class="btn" id="wa" href="#">Enviar por WhatsApp</a>
+      <a class="btn" id="mail" href="#">Enviar por email</a>
+      <small>WhatsApp 928 250 227 · ruben.simoes@astrohouse.pt. Se os botões não abrirem, copia a resposta e manda-ma como preferires.</small>
+    </div>
+  </form>
+</section>
+
+<p class="foot">Preparado por Ruben Simões para a Braga Luz, a 5 de dezembro de 2026. Peças Sol's, Roly e Beechfield, fornecidas e personalizadas pela Teefactory. Preços confirmados nesse dia no simulador e no carrinho da Teefactory, na cor indicada, com a marca nas posições descritas e com tamanhos misturados (coletes até XXL e 3XL, calças até 60): o preço não muda com a cor nem com o tamanho.</p>
+</div>
+<script>
+{
+const D={
+co:{label:'Colete',qty:5,unit:'coletes',min:5,sizes:['S','M','L','XL','XXL','3XL'],items:[
+ {k:'A',name:'Colete multibolsos leve',piece:"Sol's Wild",cor:'bege',price:185.10,mark:'Peito 8 cm + costas 30 cm',
+  g:{hero:[['co-a-frente','Frente com a marca'],['co-a-costas','Costas com a marca']],th:[['co-a-marca','O BL ao peito'],['co-a-marca-costas','A marca nas costas'],['co-a-bolsos','Bolsos com aba e fecho'],['co-a-gola','Gola e rede nas costas'],['co-a-fecho','Fecho à frente'],['co-a-bainha','Bolsos de baixo e bainha']]},
+  dl:[['Tecido',"65% poliéster, 35% algodão, 200 g/m²"],['Bolsos','9, com aba e argola'],['Costas','Meio forro em rede, areja'],['Fecho','Fecho de correr à frente'],['Cores','Bege, preto, azul-marinho'],['Tamanhos','S a 3XL']],
+  plus:['Nove bolsos: ferramentas pequenas, telemóvel e caneta sempre à mão','Leve e fresco, com rede nas costas: dá para usar todo o ano, por cima da t-shirt ou do casaco','Tecido resistente de trabalho'],
+  minus:['Só chega a 12 de janeiro: o fabricante está com falta de stock','Não aquece: no inverno é só uma camada por cima','A marca das costas é uma película colada: com muitas lavagens (a partir de umas 50 a 100) pode estalar']},
+ {k:'B',name:'Colete acolchoado multibolsos',piece:'Roly Almanzor',cor:'cinzento-chumbo',price:200.85,rec:true,mark:'Peito 8 cm + costas 30 cm',
+  g:{hero:[['co-b-frente','Frente com a marca'],['co-b-costas','Costas com a marca']],th:[['co-b-marca','O BL ao peito'],['co-b-marca-costas','A marca nas costas'],['co-b-bolso-peito','Bolso ao peito'],['co-b-bolsos','Bolsos com aba e fecho'],['co-b-lado','De lado'],['co-b-cava','Cava com elástico']]},
+  dl:[['Tecido','Exterior 65% poliéster, 35% algodão'],['Interior','Acolchoado, 100% poliéster'],['Bolsos','Ao peito, dois grandes com aba, um com fecho'],['Gola','Alta, com fecho tapado'],['Cores','Cinzento-chumbo, preto, azul-marinho, azul-rei, vermelho, branco'],['Tamanhos','S a XXL']],
+  plus:['É o cinzento que escolheste em setembro','Acolchoado: aquece o tronco e deixa os braços livres para trabalhar','Gola alta que corta o frio no pescoço','Bolsos grandes com aba, e um com fecho para o que não pode cair'],
+  minus:['No verão é quente demais: é um colete de inverno','Menos bolsos pequenos do que um colete de ferramentas','A marca das costas é uma película colada: com muitas lavagens (a partir de umas 50 a 100) pode estalar']},
+ {k:'C',name:'Colete de alta visibilidade',piece:'Roly Beta',cor:'amarelo flúor e azul-marinho',price:186.35,mark:'Peito 8 cm + costas 20 cm',
+  g:{hero:[['co-c-frente','Frente com a marca'],['co-c-costas','Costas com a marca']],th:[['co-c-marca','O BL ao peito'],['co-c-marca-costas','A marca nas costas'],['co-c-faixa','Faixa refletora e argola'],['co-c-bolsos','Bolsos de fole'],['co-c-lado','De lado'],['co-c-bolsos-costas','Bolsos nas costas']]},
+  dl:[['Tecido','Sarja 65% poliéster, 35% algodão, 200 g/m²; parte flúor 250 g/m²'],['Visibilidade','Certificado CE (EN 17353, classe B3), faixas refletoras à frente e atrás'],['Bolsos','Ao peito com argola, dois de fole com velcro, dois laterais com fecho, dois atrás'],['Cores','Azul-marinho com amarelo flúor ou com laranja flúor'],['Tamanhos','S a 2XL']],
+  plus:['Faz-se ver na estrada, em obra ou em zonas industriais, e tem certificado','Muitos bolsos, vários com fecho ou velcro','Serve também de colete de ferramentas'],
+  minus:['Só faz sentido se trabalharem em sítios onde precisam de ser vistos','A marca das costas tem de ficar mais pequena (20 cm), entre as faixas','Não aquece: é uma camada por cima','A marca das costas é uma película colada: com muitas lavagens (a partir de umas 50 a 100) pode estalar']}]},
+ca:{label:'Calças',qty:6,unit:'calças',min:5,sizes:['38','40','42','44','46','48','50','52','54','56','58','60'],items:[
+ {k:'A',name:'Calças de trabalho em tecido misto',piece:'Roly Daily',cor:'cinzento-chumbo',price:111.24,mark:'BL 8 cm na coxa',
+  g:{hero:[['ca-a-frente','Frente com a marca'],['ca-a-marca','O BL na perna']],th:[['ca-a-cintura','Cintura e pinças'],['ca-a-costas','Costas'],['ca-a-lado','De lado'],['ca-a-bolso','Bolso lateral com aba'],['ca-a-perna','Perna, de lado'],['ca-a-joelho','Joelho']]},
+  dl:[['Tecido','65% poliéster, 35% algodão, 235 g/m²'],['Cintura','Elástico atrás, ajusta-se'],['Bolsos','2 à frente, 1 lateral e 2 atrás com aba e velcro'],['Cores','Cinzento-chumbo, preto, azul-marinho, azul, verde, camel'],['Tamanhos','38 a 60']],
+  plus:['Tecido que não amarrota e seca depressa','Bolso lateral com aba para o metro ou o telemóvel','Cintura com elástico atrás: confortável o dia inteiro'],
+  minus:['Joelhos sem reforço: é onde gastam primeiro','O tecido misto aquece menos no inverno e areja menos no verão do que o algodão']},
+ {k:'B',name:'Calças de trabalho em algodão reforçado',piece:'Roly Safety',cor:'cinzento-chumbo',price:128.58,rec:true,mark:'BL 8 cm na coxa',
+  g:{hero:[['ca-b-frente','Frente com a marca'],['ca-b-marca','O BL na perna']],th:[['ca-b-cintura','Cintura e pinças'],['ca-b-costas','Costas'],['ca-b-lado','De lado'],['ca-b-bolso','Bolso lateral com aba'],['ca-b-joelho','Joelho com tecido duplo'],['ca-b-joelho2','Reforço do joelho, de lado']]},
+  dl:[['Tecido','100% algodão, 240 g/m²'],['Reforços','Tecido duplo nos joelhos e entreperna reforçada'],['Cintura','Elástico atrás, ajusta-se'],['Bolsos','2 à frente, 1 atrás e 2 laterais, com aba e velcro'],['Cores','Cinzento-chumbo, preto, azul-marinho'],['Tamanhos','38 a 60']],
+  plus:['Joelhos com tecido duplo: aguentam muito tempo de joelhos no chão','Algodão: respira bem e é confortável','Dois bolsos laterais com aba, um em cada perna'],
+  minus:['O algodão demora mais a secar quando molha','Com muitas lavagens a cor pode ficar mais clara']}
+]},
+go:{label:'Gorro',qty:10,unit:'gorros',min:10,sizes:['Gorros'],items:[
+ {k:'A',name:'Gorro liso sem dobra',piece:'Beechfield Original',cor:'verde-garrafa',price:132.40,mark:'BL bordado, cerca de 7 cm',
+  g:{hero:[['go-a','Com o BL bordado'],['go-a-marca','O bordado de perto']],th:[['go-a-corpo','Na cabeça'],['go-a-topo','A copa'],['go-a-malha','Malha dupla']]},
+  dl:[['Malha','100% acrílico, dupla camada'],['Formato','Liso, sem dobra'],['Cores','16, com verde-garrafa'],['Tamanho','Único']],
+  plus:['Leve e macio','Malha dupla: aquece bem','Formato simples que fica bem a toda a gente'],
+  minus:['Sem dobra: cobre menos as orelhas']}, 
+ {k:'B',name:'Gorro com dobra',piece:'Beechfield B45',cor:'verde-garrafa',price:138.60,rec:true,mark:'BL bordado, cerca de 7 cm',
+  g:{hero:[['go-b','Com o BL bordado na dobra'],['go-b-marca','O bordado de perto']],th:[['go-b-corpo','Na cabeça'],['go-b-lado','De lado'],['go-b-malha','A dobra de perto']]},
+  dl:[['Malha','100% acrílico de toque suave, dupla camada'],['Formato','Com dobra larga'],['Cores','Mais de 40, com verde-garrafa'],['Tamanho','Único']],
+  plus:['A dobra dá duas camadas sobre as orelhas: o mais quente dos três','O bordado fica na dobra, bem à vista','É o gorro clássico de trabalho'],
+  minus:['Um pouco mais volumoso: pode não caber bem por baixo de um capacete']},
+ {k:'C',name:'Gorro curto de pescador',piece:'Beechfield Trawler',cor:'verde-garrafa',price:134.20,mark:'BL bordado, cerca de 7 cm',
+  g:{hero:[['go-c','Com o BL bordado na dobra'],['go-c-marca','O bordado de perto']],th:[['go-c-corpo','Na cabeça'],['go-c-frente','De frente'],['go-c-malha','Malha canelada']]},
+  dl:[['Malha','Canelada, 95,5% acrílico, 4% poliéster, 0,5% elastano'],['Formato','Curto, com dobra, fica acima das orelhas'],['Cores','10, com verde-garrafa'],['Tamanho','Único']],
+  plus:['Estilo atual, com ar mais cuidado','Não aperta e não cai','Malha canelada com um pouco de elástico'],
+  minus:['Curto: não tapa as orelhas, aquece menos']}]}};
+const eur=v=>v.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const $=id=>document.getElementById(id);
+const fig=(f,c)=>`<figure data-src="img/${f}.jpg" data-cap="${c}"><img src="img/${f}.jpg" alt="${c}"><figcaption>${c}</figcaption></figure>`;
+const st={co:null,ca:null,go:null,q:{co:{},ca:{},go:{}}};
+document.querySelectorAll('.fichas').forEach(box=>{const c=box.dataset.cat,C=D[c];
+ box.innerHTML=C.items.map(o=>`<article class="ficha" id="${c}-${o.k}" data-c="${c}" data-k="${o.k}">
+ <div class="fhead"><div><span class="l">${o.k}</span><h3>${o.name}</h3>${o.rec?'<span class="rec">A minha escolha</span>':''}${o.limp?'<span class="rec prem">Para a limpeza</span>':''}<div class="pu">${o.piece} · ${o.cor} · ${o.mark}</div></div>
+ <div><span class="pr num">${eur(o.price)}</span> <span class="pu num">· ${eur(o.price/C.qty)} por ${({coletes:'colete','calças':'par',gorros:'gorro'})[C.unit]}</span></div></div>
+ <div class="fbody"><div class="gal"><div class="hero2">${o.g.hero.map(h=>fig(...h)).join('')}</div>${o.g.th.length?`<div class="thumbs">${o.g.th.map(h=>fig(...h)).join('')}</div>`:''}</div>
+ <div class="info"><dl>${o.dl.map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl>
+ <div class="pm"><div class="p"><h4>Vantagens</h4><ul>${o.plus.map(p=>`<li>${p}</li>`).join('')}</ul></div><div class="m"><h4>Desvantagens</h4><ul>${o.minus.map(p=>`<li>${p}</li>`).join('')}</ul></div></div>
+ <button type="button" class="pick2" data-c="${c}" data-k="${o.k}">Escolher ${o.k}</button></div></div></article>`).join('');});
+document.querySelectorAll('[data-pick]').forEach(s=>{const c=s.dataset.pick;s.innerHTML=D[c].items.map(o=>`<button type="button" data-c="${c}" data-k="${o.k}">${o.k} · ${o.name}</button>`).join('')+`<button type="button" data-c="${c}" data-k="">Não quero</button>`;});
+document.querySelectorAll('[data-q]').forEach(s=>{const c=s.dataset.q;s.innerHTML=D[c].sizes.map(z=>`<div><label for="q-${c}-${z}">${z}</label><input id="q-${c}-${z}" type="number" inputmode="numeric" min="0" max="60" value="0" data-c="${c}" data-s="${z}"></div>`).join('');});
+const lb=$('lb');
+document.addEventListener('click',e=>{const f=e.target.closest('.gal figure,.exg figure');if(f){$('lbi').src=f.dataset.src;$('lbi').alt=f.dataset.cap;$('lbc').textContent=f.dataset.cap;lb.classList.add('on');}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const tot=c=>Object.values(st.q[c]).reduce((a,b)=>a+b,0);
+function render(){
+ document.querySelectorAll('.ficha').forEach(b=>{const on=st[b.dataset.c]===b.dataset.k;b.classList.toggle('sel',on);b.querySelector('.pick2').textContent=on?'Escolhido ✓':'Escolher '+b.dataset.k;});
+ document.querySelectorAll('[data-pick] button').forEach(b=>b.setAttribute('aria-pressed',st[b.dataset.c]===b.dataset.k));
+ document.querySelectorAll('[data-show]').forEach(s=>s.hidden=!st[s.dataset.show]);
+ const parts=[];let lines=['Roupa de trabalho Braga Luz',''];
+ for(const c of ['co','ca','go']){const C=D[c];const k=st[c];
+  if(k===null){lines.push(`${C.label}: (por escolher)`);continue}
+  if(k===''){lines.push(`${C.label}: não quero`);continue}
+  const o=C.items.find(i=>i.k===k),n=tot(c);
+  const sz=c==='go'?(n?`${n} gorros`:'(quantidade por preencher)'):(C.sizes.filter(z=>st.q[c][z]).map(z=>`${z}: ${st.q[c][z]}`).join(', ')+(n?` (${n} no total)`:'')||'(tamanhos por preencher)');
+  lines.push(`${C.label}: ${o.k}, ${o.name} (${o.piece}), ${o.cor}`,`  ${c==='go'?'Quantidade':'Tamanhos'}: ${sz}`);
+  if(n) parts.push(`<b class="num">${n}</b><span>${C.unit}${n<C.min?` · <span class="over">o mínimo é ${C.min}</span>`:''}</span>`);}
+ $('live').innerHTML=parts.length?parts.join(''):'<span>Escolhe as peças e põe as quantidades.</span>';
+ const obs=$('obs').value.trim();if(obs)lines.push('','Notas: '+obs);
+ $('msg').textContent=lines.join('\n');
+ const t=encodeURIComponent($('msg').textContent);
+ $('wa').href='https://wa.me/351928250227?text='+t;
+ $('mail').href='mailto:ruben.simoes@astrohouse.pt?subject='+encodeURIComponent('Roupa de trabalho Braga Luz · resposta')+'&body='+t;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.pick2,[data-pick] button');if(b){st[b.dataset.c]=b.dataset.k;render();}});
+document.addEventListener('input',e=>{const i=e.target;if(i.dataset&&i.dataset.s){st.q[i.dataset.c][i.dataset.s]=Math.max(0,parseInt(i.value)||0);render();}});
+$('obs').addEventListener('input',render);
+$('f').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='Copiado';}catch(_){$('copy').textContent='Seleciona o texto e copia';}setTimeout(()=>$('copy').textContent='Copiar resposta',2200);});
+render();
+}
+
+</script>
+</body>
+</html>
