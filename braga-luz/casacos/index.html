@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casacos Braga Luz · Decisões</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;700&display=swap">
+<style>
+/* VOICE: próximo, direto, de tio para sobrinho — números certos, sem floreados
+   IDEA: a folha de escolha que se leva ao armazém: três peças penduradas, uma escolhe-se
+   PICTURE: as três silhuetas em verde-garrafa, lado a lado, com a marca onde vai
+   COLOUR and TYPE: abeto/osso/sálvia da Braga Luz; Archivo Black + Manrope
+   LAYOUT: hero escuro, três cartões de escolha, comparação, perguntas, envio */
+:root{color-scheme:light dark;--abeto:#123527;--osso:#F4F1EA;--salvia:#8FCBA5;--garrafa:#1d4a35;
+--bg:light-dark(#F4F1EA,#0F2A1F);--bg2:light-dark(#EDE9DD,#123527);--card:light-dark(#FCFBF6,#173F2E);--ink:light-dark(#123527,#F4F1EA);--ink2:light-dark(#41504A,#D8DFD9);--mute:light-dark(#66756d,#A9BBB0);--line:light-dark(#D9D3C4,#2C5A45);--accent:light-dark(#1F5C41,#8FCBA5);--accent-ink:light-dark(#F4F1EA,#123527);--warn:light-dark(#8a4b12,#f0b37a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black","Arial Black",Arial,sans-serif;font-weight:400;margin:0;text-wrap:balance;line-height:1.08}
+h2{font-size:clamp(22px,3vw,28px)}h3{font-size:18px}p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 18px 72px}
+.sec{margin-top:52px}.lead{color:var(--ink2);max-width:68ch;margin-top:8px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.hero{background:var(--abeto);color:var(--osso);border-radius:14px;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+.hero small{display:block;color:var(--salvia);font-weight:700;font-size:14px;margin-bottom:10px}
+.hero h1{font-size:clamp(30px,4.6vw,48px)}
+.hero p{color:rgba(244,241,234,.88);margin-top:14px;font-size:17px;max-width:56ch}
+.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trio figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;position:relative}.trio img{width:100%;aspect-ratio:1;object-fit:contain;display:block}.trio span{position:absolute;left:8px;top:6px;font-family:'Archivo Black',Arial;color:#123527;font-size:18px}
+.pill{display:inline-flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill a{color:var(--osso);border:1px solid rgba(244,241,234,.35);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;font-size:14px}
+.pill a:focus-visible{outline:2px solid var(--salvia);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+  <div>
+    <small>Braga Luz · casacos de inverno · dezembro 2026</small>
+    <h1>Casacos de inverno para a equipa</h1>
+    <p>Alex, escolhi três casacos em <b>verde-garrafa</b>, a mesma cor das t-shirts, todos pensados para trabalhar à vontade, de braços no ar. Cada um tem o seu ponto forte. Juntei um quarto, mais caro, para veres o que se ganha se quiseres subir de qualidade. Vês cada um a fundo, escolhes um, dizes quantos e de que tamanho, e mandas-me tudo pelo botão no fim.</p>
+    <nav class="pill"><a href="#f-A">A · Softshell</a><a href="#f-B">B · Polar</a><a href="#f-C">C · Sweat</a><a href="#f-D">D · Softshell com capuz</a><a href="#comparar">Lado a lado</a><a href="#responder">Responder</a></nav>
+  </div>
+  <div class="trio"><figure><img src="img/a-mock-frente.jpg" alt="A, softshell"><span>A</span></figure><figure><img src="img/d-mock-frente.jpg" alt="B, casaco polar"><span>B</span></figure><figure><img src="img/c-mock-frente.jpg" alt="C, sweat com capuz"><span>C</span></figure><figure><img src="img/e-mock-frente.jpg" alt="D, softshell com capuz"><span>D</span></figure></div>
+</header>
+
+<style>
+.ficha{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ficha.sel{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.fhead{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.fhead .l{font-family:"Archivo Black",Arial;font-size:30px;color:var(--accent);margin-right:10px}
+.fhead h3{display:inline;font-size:22px}
+.fhead .rec{font-size:13px;font-weight:700;background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:3px 9px;margin-left:8px;vertical-align:middle}
+.fhead .rec.prem{background:var(--bg2);color:var(--ink)}.fhead .pr{font-family:"Archivo Black",Arial;font-size:26px}.fhead .pu{color:var(--mute);font-size:14px}
+.fbody{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0}
+.gal{background:#fff;padding:14px;display:grid;gap:10px}
+.hero2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal figure{margin:0;position:relative;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1}
+.gal .hero2 img{object-fit:contain;background:#fff}
+.gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(18,53,39,.86);color:#F4F1EA;font-size:12.5px;font-weight:700;padding:3px 8px;border-radius:6px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.thumbs img{aspect-ratio:4/5}
+.info{padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}
+.info dt{color:var(--mute);font-weight:700}.info dd{margin:0}
+.pm{display:grid;gap:10px}
+.pm h4{margin:0 0 4px;font-size:14px}
+.pm ul{margin:0;padding-left:0;list-style:none;font-size:15px;color:var(--ink2)}
+.pm li{padding:4px 0 4px 22px;position:relative}
+.pm .p li::before{content:"+";position:absolute;left:4px;color:var(--accent);font-weight:800}
+.pm .m li::before{content:"−";position:absolute;left:4px;color:var(--warn);font-weight:800}
+.pick2{margin-top:auto;font:700 15px Manrope,Arial;min-height:46px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.ficha.sel .pick2{background:var(--accent);color:var(--accent-ink)}
+.pick2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nota-img{font-size:13px;color:var(--mute);margin-top:10px}
+.lb{position:fixed;inset:0;background:rgba(10,20,15,.92);display:none;align-items:center;justify-content:center;z-index:9;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:88vh;border-radius:8px;background:#fff}
+.lb p{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#F4F1EA;font-weight:700}
+@media(max-width:860px){.fbody{grid-template-columns:1fr}}
+@media(max-width:480px){.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="opcoes">
+  <h2>As opções, peça a peça</h2>
+  <p class="lead">Preços para 12 casacos, sem IVA e com portes, já com a marca à frente e atrás. Como nas t-shirts, a Teefactory fatura sem IVA (é uma empresa espanhola) e o teu contabilista declara a compra. Toca numa imagem para a ver em grande.</p>
+  <div id="fichas"></div>
+  <p class="nota-img">As duas primeiras imagens de cada opção são simulações nossas, com a marca à escala (8 cm ao peito, 30 cm nas costas), feitas sobre fotos reais da peça. As restantes são fotos do fabricante. Onde está escrito «cor simulada», a foto original é de outra cor e foi passada para a cor certa, porque o fabricante não tem esse ângulo nessa cor.</p>
+  <div class="lb" id="lb" role="dialog" aria-label="Imagem em grande"><img id="lbi" alt=""><p id="lbc"></p></div>
+</section>
+
+<style>
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-top:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);background:var(--bg2);font-weight:700}
+.mh{vertical-align:top;width:21%;text-align:center;font-size:13.5px;color:var(--ink);background:var(--bg2)}.mh img{display:block;width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;margin:0 auto 8px;background:#fff;border-radius:10px}.mh span{display:block;font-weight:700;line-height:1.3;min-height:2.6em}.mh b{font-family:'Archivo Black',Arial;font-weight:400;color:var(--accent);margin-right:4px}
+@media(max-width:600px){.mh img{display:none}}
+tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:var(--ink2);white-space:nowrap}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.note h3{font-size:16px;margin-bottom:6px}.note p{font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.notes{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8.5em;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.5em;color:var(--mute);font-weight:700}}
+</style>
+<section class="sec" id="comparar">
+  <h2>Lado a lado</h2>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th style="width:16%"></th><th class="mh"><img src="img/a-mock-frente.jpg" alt=""><span><b>A</b> Softshell sem capuz</span></th><th class="mh"><img src="img/d-mock-frente.jpg" alt=""><span><b>B</b> Casaco polar com fecho</span></th><th class="mh"><img src="img/c-mock-frente.jpg" alt=""><span><b>C</b> Sweat com capuz e fecho</span></th><th class="mh"><img src="img/e-mock-frente.jpg" alt=""><span><b>D</b> Softshell com capuz</span></th></tr></thead>
+    <tbody>
+      <tr><td>Capuz</td><td>Não</td><td>Não</td><td>Sim, com cordão</td><td>Sim, amovível</td></tr>
+      <tr><td>Chuva e vento</td><td>Corta-vento, repele água</td><td>Não protege</td><td>Não protege</td><td>Impermeável (5000 mm), respirável</td></tr>
+      <tr><td>Calor</td><td>Forro micropolar, 300 g</td><td>Polar, 300 g</td><td>Felpa, 280 g</td><td>3 camadas com micropolar, 340 g</td></tr>
+      <tr><td>Braços no ar</td><td>Tecido com 8% de elastano</td><td>Polar elástico</td><td>Malha</td><td>Mangas raglan, 5% de elastano</td></tr>
+      <tr><td>Bolsos</td><td>3, todos com fecho</td><td>2 laterais com fecho</td><td>Bolso canguru</td><td>3 com fecho</td></tr>
+      <tr><td>Marca</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td><td>Peito 8 cm + costas 30 cm</td></tr>
+      <tr><td>Impressão</td><td>Transfer digital (DTF)</td><td>Transfer digital (DTF)</td><td>Serigrafia, como as t-shirts</td><td>Transfer digital (DTF)</td></tr>
+      <tr><td>Cor</td><td>Verde-garrafa</td><td>Verde-garrafa</td><td>Verde-garrafa</td><td>Preto (não há verde)</td></tr>
+      <tr><td>12 casacos</td><td class="num">375,84 €</td><td class="num">312,12 €</td><td class="num">314,76 €</td><td class="num">652,20 €</td></tr>
+    </tbody>
+  </table></div>
+  <div class="notes">
+    <div class="note"><h3>Como vai a marca</h3><p>Nos softshells e no polar a marca vai em transfer digital, que é o que estas peças aceitam; na sweat vai em serigrafia, como nas t-shirts. O bordado fica para modelos mais caros. Ao peito o transfer aguenta bem. Nas costas, uma marca grande pode estalar nas dobras ao fim de muitas lavagens: lavar do avesso, a 30 °C e sem máquina de secar ajuda muito.</p></div>
+    <div class="note"><h3>Porque o peito vai a 8 cm</h3><p>Nas t-shirts o monograma BL saiu a 10 cm porque aceitámos as medidas da maquete do fornecedor, e ficou grande. Nos casacos vai a 8 cm, a medida que tínhamos definido. Antes de aprovar a maquete, meço a marca com fita numa peça vestida.</p></div>
+    <div class="note"><h3>Quantidade</h3><p>O mínimo de encomenda é 10 peças (5 no softshell com capuz). Quantas mais, mais barato fica cada casaco. Nos casacos não convém encomendar reservas: pede só as que vão ser usadas.</p></div>
+    <div class="note"><h3>Prazo</h3><p>Uma encomenda feita esta semana chega por volta de <b>23 de dezembro</b>.</p></div>
+  </div>
+</section>
+
+<style>
+.form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin-top:16px;display:grid;gap:22px}
+.q label,.q .lab{display:block;font-weight:700;margin-bottom:8px}
+.q .hint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{font:700 15px Manrope,Arial;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.seg button:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sizes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.sizes div{display:grid;gap:4px;text-align:center;font-weight:700;font-size:14px}
+input,textarea{font:16px Manrope,Arial;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.sizes input{text-align:center;min-height:44px}
+textarea{min-height:84px;resize:vertical}
+.live{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;background:var(--bg2);border-radius:10px;padding:14px 16px}
+.live b{font-family:"Archivo Black",Arial;font-size:26px}.live span{color:var(--ink2);font-size:15px}
+.live .over{color:var(--warn);font-weight:700}
+.out{background:var(--abeto);color:var(--osso);border-radius:12px;padding:18px}
+.out pre{white-space:pre-wrap;font:15px/1.6 Manrope,Arial;margin:0 0 14px;background:rgba(244,241,234,.07);padding:14px;border-radius:8px;border:1px solid rgba(244,241,234,.15)}
+.btn{display:inline-flex;align-items:center;min-height:44px;font:700 15px Manrope,Arial;padding:10px 18px;border-radius:999px;border:0;background:var(--osso);color:var(--abeto);cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.w{background:var(--salvia)}
+.out small{display:block;color:rgba(244,241,234,.75);font-size:13px}
+@media(max-width:600px){.sizes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="sec" id="responder">
+  <h2>Responder</h2>
+  <p class="lead">Quatro coisas e fica fechado. Com isto peço a confirmação à Teefactory, confiro a maquete e mando-te tudo para aprovares, como da outra vez.</p>
+  <form class="form" id="f">
+    <div class="q"><span class="lab">1 · Que casaco?</span>
+      <div class="seg" id="segOpt"></div></div>
+    <div class="q" id="qBack"><span class="lab">2 · Marca nas costas?</span>
+      <p class="hint">Só com o peito fica mais discreto e não há nada nas costas que possa estalar com as lavagens.</p>
+      <div class="seg" id="segBack"></div></div>
+    <div class="q"><span class="lab">3 · Tamanhos e quantidades</span>
+      <p class="hint">O casaco veste por cima da t-shirt ou de uma camisola. Quem usa L na t-shirt costuma precisar de XL no casaco. Na dúvida, escolhe o tamanho acima.</p>
+      <div class="sizes" id="sizes"></div></div>
+    <div class="live" id="live" aria-live="polite"></div>
+    <div class="q"><label for="obs">4 · Algum comentário? <span style="font-weight:400;color:var(--mute)">(opcional)</span></label>
+      <textarea id="obs" placeholder="Por exemplo: a limpeza trabalha dentro de casa, precisa mesmo de casaco?"></textarea></div>
+    <div class="out">
+      <pre id="msg"></pre>
+      <button type="button" class="btn w" id="copy">Copiar resposta</button>
+      <a class="btn" id="wa" href="#">Enviar por WhatsApp</a>
+      <a class="btn" id="mail" href="#">Enviar por email</a>
+      <small>WhatsApp 928 250 227 · ruben.simoes@astrohouse.pt. Se os botões não abrirem, copia a resposta e manda-ma como preferires.</small>
+    </div>
+  </form>
+</section>
+
+<style>.foot{margin-top:44px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}</style>
+<p class="foot">Preparado por Ruben Simões para a Braga Luz, a 5 de dezembro de 2026. Peças Roly e Kariban, fornecidas e personalizadas pela Teefactory. Preços confirmados nesse dia no simulador e no carrinho da Teefactory, para 12 casacos na cor indicada, com a marca à frente e atrás, e com tamanhos misturados (até XXL; 3XL no softshell com capuz): o preço não muda com o tamanho.</p>
+</div>
+
+<script>
+{
+const O=[
+ {k:'A',name:'Softshell sem capuz',piece:'Roly Antártida',cor:'verde-garrafa',price:375.84,rec:true,mark:'Peito 8 cm + costas 30 cm',
+  plus:['Corta-vento e repele água: serve para trabalho na rua','O tecido estica (8% de elastano): mexe bem de braços no ar','Três bolsos com fecho, nada cai a subir um escadote','Leve e com bom aspeto: dá para uma reunião com um cliente'],
+  minus:['Não tem capuz: com chuva a sério precisa de boné ou gorro','Num dia muito frio pede uma camisola por baixo','A marca nas costas é transfer digital: pode estalar com muitas lavagens a quente']},
+ {k:'B',name:'Casaco polar com fecho',piece:'Roly New Artic',cor:'verde-garrafa',price:312.12,mark:'Peito 8 cm + costas 30 cm',
+  plus:['Polar elástico e macio: total liberdade de braços','Leve e quente, 300 g','Dois bolsos com fecho, escondidos nas costuras','Seca depressa e lava-se a 40 °C','Cordões de ajuste por dentro, nas ilhargas'],
+  minus:['Não tem capuz','Não protege da chuva nem do vento: em dia de chuva precisa de um impermeável por cima','O polar agarra pó e pelos e, com o uso, faz borboto','A marca é transfer digital: nas costas pode estalar com muitas lavagens a quente']},
+ {k:'C',name:'Sweat com capuz e fecho',piece:'Roly Montblanc',cor:'verde-garrafa',price:314.76,mark:'Peito 8 cm + costas 30 cm',
+  plus:['Tem capuz','Malha confortável: mexe bem de braços no ar','Serigrafia, a mesma impressão das t-shirts: dura a vida da peça','Fácil de lavar; serve bem à limpeza, que trabalha dentro de casa'],
+  minus:['Não protege da chuva nem do vento: é uma camada, não um casaco de inverno','Encharca com chuva e demora a secar','Bolso sem fecho: as coisas caem','Com o uso faz borboto e fica com ar gasto']},
+ {k:'D',name:'Softshell com capuz',piece:'Kariban K413',cor:'preto',price:652.20,premium:true,mark:'Peito 8 cm + costas 30 cm',
+  plus:['Três camadas com membrana respirável: impermeável até 5000 mm e não abafa','Capuz que se tira e põe, com cordão de ajuste','Mangas raglan, sem costura no ombro: a maior amplitude de braços para trabalhar em tetos e quadros','Três bolsos com fecho, um deles ao peito','Fecho escondido por dentro para a personalização: a marca fica mais limpa','Interior em micropolar, quente sem ser pesado'],
+  minus:['Não existe em verde-garrafa: fica em preto (há também cinzento, azul-marinho, azul-rei e vermelho)','A marca é transfer digital: nas costas pode estalar com muitas lavagens a quente']}];
+const eur=v=>v.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const SZ=['S','M','L','XL','XXL','3XL'];
+const st={opt:'A',back:true,q:{S:0,M:0,L:0,XL:0,XXL:0,'3XL':0}};
+const $=id=>document.getElementById(id);
+
+const G={
+ D:{hero:[['e-mock-frente','Frente com a marca'],['e-mock-costas','Costas com a marca (cor simulada)']],th:[['e-modelo','No corpo (cor simulada)'],['e-capuz','Capuz amovível (noutra cor)'],['e-interior','Interior e bolso (noutra cor)'],['e-titanium','Também em cinzento']],
+    dl:[['Tecido','3 camadas: exterior 95% poliéster e 5% elastano, membrana respirável, interior micropolar'],['Peso','340 g/m²'],['Proteção','Impermeável até 5000 mm, respirável'],['Capuz','Amovível, com cordão'],['Mangas','Raglan, punhos ajustáveis'],['Bolsos','2 frontais e 1 ao peito, com fecho'],['Cores','Preto, cinzento, azul-marinho, azul-rei, vermelho']]},
+ A:{hero:[['a-mock-frente','Frente com a marca'],['a-mock-costas','Costas com a marca (cor simulada)']],th:[['a-modelo','No corpo'],['a-gola','Gola e bolso ao peito'],['a-bainha','Bainha com cordão e bolso'],['a-peito-preto','Detalhe do fecho (noutra cor)']],
+    dl:[['Tecido','Softshell de 2 camadas, 92% poliéster, 8% elastano'],['Interior','Micropolar, 300 g/m²'],['Proteção','Corta-vento, repele água (1000 mm)'],['Bolsos','3 com fecho: 1 ao peito, 2 laterais'],['Punhos','Velcro, bainha com cordão'],['Tamanhos','S a 3XL · L 58×74 cm, XL 60×75 cm']]},
+ B:{hero:[['d-mock-frente','Frente com a marca'],['d-mock-costas','Costas com a marca (cor simulada)']],th:[['d-modelo','No corpo (cor simulada)'],['d-lado','De lado (cor simulada)'],['d-costas-foto','Costas, sem marca (cor simulada)']],
+    dl:[['Tecido','Polar (fleece) 100% poliéster, elástico'],['Peso','300 g/m²'],['Proteção','Aquece, mas não protege da chuva nem do vento'],['Capuz','Não tem'],['Bolsos','2 laterais com fecho, nas costuras'],['Punhos','Remate elástico, ajusta ao pulso'],['Ajuste','Cordões laterais por dentro']]},
+ C:{hero:[['c-mock-frente','Frente com a marca'],['c-mock-costas','Costas com a marca (cor simulada)']],th:[['c-modelo','No corpo'],['c-capuz','Com o capuz'],['c-bolso','Bolso canguru'],['c-lado','De lado']],
+    dl:[['Tecido','Felpa, 50% algodão, 50% poliéster'],['Peso','280 g/m²'],['Proteção','Nenhuma contra chuva ou vento'],['Capuz','Fixo, com cordão'],['Bolsos','Canguru, sem fecho'],['Tamanhos','XS a 2XL · L 60×70 cm, XL 63×73 cm']]}};
+const fig=(f,c)=>`<figure data-src="img/${f}.jpg" data-cap="${c}"><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`;
+$('fichas').innerHTML=O.map(o=>{const g=G[o.k];return `<article class="ficha" id="f-${o.k}" data-k="${o.k}">
+ <div class="fhead"><div><span class="l">${o.k}</span><h3>${o.name}</h3>${o.rec?'<span class="rec">A minha escolha</span>':''}${o.premium?'<span class="rec prem">Modelo mais caro</span>':''}<div class="pu">${o.piece} · ${o.cor} · ${o.mark}</div></div>
+ <div><span class="pr num">${eur(o.price)}</span> <span class="pu num">· ${eur(o.price/12)} por casaco</span></div>
+ </div>
+ <div class="fbody"><div class="gal"><div class="hero2">${g.hero.map(h=>fig(...h)).join('')}</div><div class="thumbs">${g.th.map(h=>fig(...h)).join('')}</div></div>
+ <div class="info"><dl>${g.dl.map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl>
+ <div class="pm"><div class="p"><h4>Vantagens</h4><ul>${o.plus.map(p=>`<li>${p}</li>`).join('')}</ul></div><div class="m"><h4>Desvantagens</h4><ul>${o.minus.map(p=>`<li>${p}</li>`).join('')}</ul></div></div>
+ <button type="button" class="pick2" data-k="${o.k}">Escolher ${o.k}</button></div></div></article>`}).join('');
+const lb=$('lb');
+$('fichas').addEventListener('click',e=>{const f=e.target.closest('figure');if(f){$('lbi').src=f.dataset.src;$('lbi').alt=f.dataset.cap;$('lbc').textContent=f.dataset.cap;lb.classList.add('on');}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+$('segOpt').innerHTML=O.map(o=>`<button type="button" data-k="${o.k}">${o.k} · ${o.name}</button>`).join('');
+$('segBack').innerHTML='<button type="button" data-b="1">Sim, peito e costas</button><button type="button" data-b="0">Só peito</button>';
+$('sizes').innerHTML=SZ.map(s=>`<div><label for="s-${s}">${s}</label><input id="s-${s}" type="number" inputmode="numeric" min="0" max="40" value="0" data-s="${s}"></div>`).join('');
+
+const cur=()=>O.find(o=>o.k===st.opt);
+function render(){
+ document.querySelectorAll('.ficha').forEach(b=>b.classList.toggle('sel',b.dataset.k===st.opt));document.querySelectorAll('.pick2').forEach(b=>b.textContent=b.dataset.k===st.opt?'Escolhido ✓':'Escolher '+b.dataset.k);
+ document.querySelectorAll('#segOpt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===st.opt));
+ document.querySelectorAll('#segBack button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.b==='1')===st.back));
+ const n=SZ.reduce((a,s)=>a+st.q[s],0),o=cur();
+ $('live').innerHTML=!n?'<span>Põe as quantidades por tamanho.</span>':`<b class="num">${n} peças</b>`+(n<10?'<span class="over">O mínimo de encomenda é 10 peças (5 no softshell com capuz). Quantas mais, mais barato fica cada casaco.</span>':'');
+ const sz=SZ.filter(s=>st.q[s]).map(s=>`${st.q[s]} ${s}`).join(' + ')||'(por preencher)';
+ const back=st.back?'peito e costas':'só peito';
+ const obs=$('obs').value.trim();
+ $('msg').textContent=`Casacos Braga Luz\n\nOpção: ${o.k}, ${o.name} (${o.piece}), ${o.cor}\nMarca: ${back}\nTamanhos: ${sz}${n?` = ${n} peças`:''}`+(obs?`\n\nNotas: ${obs}`:'');
+ const t=encodeURIComponent($('msg').textContent);
+ $('wa').href='https://wa.me/351928250227?text='+t;
+ $('mail').href='mailto:ruben.simoes@astrohouse.pt?subject='+encodeURIComponent('Casacos Braga Luz · resposta')+'&body='+t;
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.pick2,#segOpt button');if(b){st.opt=b.dataset.k;render();}
+ const bb=e.target.closest('#segBack button');if(bb){st.back=bb.dataset.b==='1';render();}
+});
+$('sizes').addEventListener('input',e=>{const s=e.target.dataset.s;if(s){st.q[s]=Math.max(0,parseInt(e.target.value)||0);render();}});
+$('obs').addEventListener('input',render);
+$('f').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='Copiado';}catch(_){$('copy').textContent='Seleciona o texto e copia';}setTimeout(()=>$('copy').textContent='Copiar resposta',2200);});
+render();
+}
+</script>
+</body>
+</html>
